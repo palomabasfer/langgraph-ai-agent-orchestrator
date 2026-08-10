@@ -14,3 +14,5 @@ data/processed/*
 data/reports/*
 !data/reports/.gitkeep
 .DS_Store
+
+*.pyc
